@@ -1,29 +1,35 @@
-# CSS Animation 3
+# CSS Animations Practice
 
-A practice project for CSS layout, hover effects, scroll animations, and glass-style navigation links.
+A practice repository for CSS layouts, hover effects, scroll animations, and glass-style navigation links.
 
 ## Table of Contents
 
 - [Preview](#preview)
+- [Projects](#projects)
 - [Features](#features)
-- [Project Structure](#project-structure)
+- [Repository Structure](#repository-structure)
 - [How to Run](#how-to-run)
-- [Implementation Highlights](#implementation-highlights)
 - [Browser Support](#browser-support)
 
 ## Preview
 
 ### Main animation page
 
-![Main animation page preview](main-animation.png)
+![Main animation page preview](Animetion%203/main-animation.png)
 
 The main page contains a responsive grid of animated color tiles and a pill-shaped glass navigation link.
 
 ### Scroll animation cards page
 
-![Cards animation page preview](cards-animation.png)
+![Cards animation page preview](Animetion%203/cards-animation.png)
 
 The cards page displays responsive landscape cards with scroll-timeline entry animations and smooth hover effects.
+
+## Projects
+
+- [Animation 1](Animetion%201/) - CSS animation practice.
+- [Animation 2](Animetion%202/) - CSS animation practice.
+- [Animation 3](Animetion%203/) - Responsive tile and card animations.
 
 ## Features
 
@@ -34,35 +40,30 @@ The cards page displays responsive landscape cards with scroll-timeline entry an
 - Responsive layouts for desktop, tablet, and mobile
 - Centered pill-shaped glass navigation links
 
-## Project Structure
+## Repository Structure
 
 ```text
-Animetion 3/
-|-- index.html
-|-- style.css
-|-- cards.html
-|-- cards.css
-|-- main-animation.png
-|-- cards-animation.png
-`-- READMI.md
+Css Animetions/
+|-- Animetion 1/
+|-- Animetion 2/
+|-- Animetion 3/
+|   |-- index.html
+|   |-- style.css
+|   |-- cards.html
+|   |-- cards.css
+|   |-- main-animation.png
+|   `-- cards-animation.png
+`-- README.md
 ```
 
 ## How to Run
 
-1. Open `index.html` in a modern browser.
-2. Hover over the tiles to see the animation.
+1. Open an animation project's `index.html` in a modern browser.
+2. For Animation 3, hover over the tiles to see the animation.
 3. Select **Another card css** to open `cards.html`.
 4. Scroll through the cards page to view the scroll animations.
 
 No build tools or dependencies are required.
-
-## Implementation Highlights
-
-- CSS Grid creates the responsive tile and card layouts.
-- `:has()` applies muted effects to sibling elements.
-- `animation-timeline: view()` and `animation-range` control card entrance behavior.
-- `backdrop-filter` creates the glass-style navigation links.
-- Transitions provide smooth hover, blur, opacity, and scale changes.
 
 ## Browser Support
 
